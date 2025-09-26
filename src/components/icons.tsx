@@ -1,0 +1,25 @@
+import type { SVGProps } from "react";
+
+export function FaceGuardLogo(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+      <path d="M2 17l10 5 10-5" />
+      <path d="M2 12l10 5 10-5" />
+      <path d="M12 22V12" />
+      <path d="M20 9v5.5" />
+      <path d="M4 9v5.5" />
+      <path d="M12 12L4 7" />
+      <path d="M12 12l8-5" />
+    </svg>
+  );
+}
